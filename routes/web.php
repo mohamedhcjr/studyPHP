@@ -8,4 +8,5 @@ Route::get('/', function () {
 });
 Route::get("/job",[JobController::class,"index"])->name("job");
 ###door::routes();
-
+//KLNK
+// j ob routes
