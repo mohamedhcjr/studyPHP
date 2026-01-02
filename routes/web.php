@@ -7,5 +7,5 @@ Route::get('/', function () {
     return view('welcome');
 });
 Route::get("/job",[JobController::class,"index"])->name("job");
-
+###door::routes();
 
